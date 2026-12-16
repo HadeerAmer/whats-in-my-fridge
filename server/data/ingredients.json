@@ -1,0 +1,11 @@
+{
+  "Vegetables": ["onion", "garlic", "tomato", "potato", "carrot", "bell pepper", "cucumber", "lettuce", "spinach", "broccoli", "mushroom", "zucchini", "eggplant", "green beans", "peas", "corn", "celery", "ginger", "chili pepper", "spring onion", "cabbage", "avocado", "olives", "sweet potato", "cauliflower"],
+  "Fruit": ["lemon", "lime", "apple", "banana", "blackberry", "pineapple", "orange", "strawberry"],
+  "Herbs": ["parsley", "coriander", "basil", "thyme", "mint", "oregano", "bay leaf", "rosemary"],
+  "Meat & Fish": ["chicken", "beef", "minced beef", "salmon", "tuna", "shrimp", "bacon", "lamb", "turkey"],
+  "Dairy & Eggs": ["egg", "milk", "butter", "cheese", "parmesan", "mozzarella", "feta", "cream", "yogurt", "sour cream"],
+  "Grains & Bread": ["rice", "pasta", "spaghetti", "bread", "flour", "couscous", "oats", "noodles", "tortilla", "quinoa"],
+  "Legumes & Nuts": ["lentils", "red lentils", "chickpeas", "kidney beans", "fava beans", "black beans", "peanuts", "almonds", "walnuts"],
+  "Spices": ["salt", "black pepper", "cumin", "paprika", "turmeric", "chili powder", "garam masala", "cinnamon", "nutmeg", "curry paste"],
+  "Pantry": ["olive oil", "vegetable oil", "sesame oil", "sugar", "brown sugar", "honey", "soy sauce", "vinegar", "tomato paste", "canned tomatoes", "vegetable stock", "chicken stock", "beef stock", "coconut milk", "baking powder", "vanilla extract", "cornstarch", "mustard", "mayonnaise", "tahini", "ketchup"]
+}
